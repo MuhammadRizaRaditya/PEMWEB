@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "nama": "Celana Jeans Bio Blitz (Biru Muda)",
+    "kategori": "celana",
+    "harga": 199000,
+    "gambar": "img/celana-bio-blitz.jpg"
+  },
+  {
+    "id": 2,
+    "nama": "Celana Jeans Retro Gelap",
+    "kategori": "celana",
+    "harga": 199000,
+    "gambar": "img/celana-retro-gelap.jpg"
+  },
+  {
+    "id": 3,
+    "nama": "Celana Jeans Bio Stone (Biru Tua)",
+    "kategori": "celana",
+    "harga": 199000,
+    "gambar": "img/celana-bio-stone.jpg"
+  }
+]
