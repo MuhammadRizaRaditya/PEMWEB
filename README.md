@@ -46,7 +46,7 @@ rizwear/
 | error | klik **Uji error 404** | "Gagal memuat data: HTTP 404 File not found…" |
 
 ### 1. Loading
-<img src="screenshots/01-state-loading.png" alt="State loading: status biru "Memuat produk…" tanpa kartu" width="800">
+<img src="screenshots/01-state-loading.png" alt="State loading: status biru Memuat produk tanpa kartu" width="800">
 
 ### 2. Success
 <img src="screenshots/02-state-success.png" alt="State success: 3 produk berhasil dimuat" width="800">
