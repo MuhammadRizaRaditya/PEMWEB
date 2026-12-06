@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RIZWEAR — Celana Jeans Online</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <p class="brand">RIZWEAR</p>
+      <nav class="nav" aria-label="Navigasi utama">
+        <a href="#katalog">Katalog</a>
+        <a href="#kontak">Kontak</a>
+        <a href="#buletin">Buletin</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <h1>Celana jeans, tiga pilihan warna.</h1>
+          <p>Dari biru muda sampai biru tua. Lihat tiap varian di katalog, lalu klik fotonya untuk memilih.</p>
+          <a class="btn" href="#katalog">Lihat katalog</a>
+        </div>
+        <img src="img/detail-semua-warna.jpg" width="800" height="800" alt="Tiga celana jeans dalam warna biru muda, biru tua, dan gelap">
+      </div>
+    </section>
+
+    <section class="section" id="katalog" aria-labelledby="judul-galeri">
+      <div class="wrap">
+        <h2 id="judul-galeri">Katalog Produk</h2>
+        <p class="hint">Data dimuat dari <code>data/produk.json</code> memakai Fetch API. Tombol di bawah untuk menguji tiap tampilan.</p>
+
+        <div class="toolbar">
+          <button type="button" id="btn-muat">Muat ulang</button>
+          <button type="button" id="btn-kosong">Uji data kosong</button>
+          <button type="button" id="btn-error">Uji error 404</button>
+        </div>
+
+        <p id="status-galeri" class="status" role="status" aria-live="polite">Menunggu data…</p>
+        <p id="nama-terpilih" class="pilihan">Klik gambar produk untuk melihat namanya di sini.</p>
+
+        <div id="grid-produk" class="grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="kontak" aria-labelledby="judul-kontak">
+      <div class="wrap two-col">
+        <div>
+          <h2 id="judul-kontak">Hubungi RIZWEAR</h2>
+          <p class="hint">Tanya stok, ukuran, atau pengiriman. Kami balas secepatnya.</p>
+        </div>
+
+        <form id="form-kontak" novalidate>
+          <div class="field">
+            <label for="nama">Nama lengkap</label>
+            <input type="text" id="nama" name="nama" autocomplete="name" placeholder="Minimal 3 karakter">
+          </div>
+
+          <div class="field">
+            <label for="kategori">Kategori pesan</label>
+            <select id="kategori" name="kategori">
+              <option value="">— Pilih kategori —</option>
+              <option value="produk">Produk</option>
+              <option value="pesanan">Pesanan</option>
+              <option value="pengiriman">Pengiriman</option>
+              <option value="kerja sama">Kerja sama</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="pesan">Pesan</label>
+            <textarea id="pesan" name="pesan" rows="4" placeholder="Minimal 10 karakter"></textarea>
+          </div>
+
+          <label class="check">
+            <input type="checkbox" id="setuju" name="setuju">
+            Saya menyetujui data ini digunakan untuk keperluan demonstrasi praktikum.
+          </label>
+
+          <button type="submit">Kirim pesan</button>
+          <p id="status-form" class="status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section" id="buletin" aria-labelledby="judul-newsletter">
+      <div class="wrap">
+        <h2 id="judul-newsletter">Buletin</h2>
+        <label class="check">
+          <input type="checkbox" id="langganan">
+          Saya ingin menerima info promo dan koleksi terbaru RIZWEAR
+        </label>
+        <p id="status-newsletter" class="status" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>RIZWEAR · Pemrograman Web I (INF2511) · Sub-CPMK06.1.2 · Tahun Akademik 2026</p>
+    </div>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+  <script type="module" src="js/form.js"></script>
+  <script type="module" src="js/newsletter.js"></script>
+</body>
+</html>
