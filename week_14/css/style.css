@@ -1,0 +1,37 @@
+/* Identitas visual RIZWEAR di atas Bootstrap. Tidak menimpa komponen Bootstrap. */
+:root {
+  --w14-indigo: #14203f;
+  --w14-blue: #2d4a8a;
+  --w14-stitch: #c77818;
+}
+
+body { background: #f7f8fa; color: #1c2230; }
+
+.site-header { background: var(--w14-indigo); color: #fff; border-bottom: 3px dashed var(--w14-stitch); }
+.brand { font-weight: 800; letter-spacing: .18em; font-size: 1.3rem; }
+.site-header a { color: #cfd9ee; text-decoration: none; }
+.site-header a:hover { color: #fff; }
+
+.hero h1 { color: var(--w14-indigo); letter-spacing: -.01em; }
+.hero-img { width: 100%; height: auto; }
+
+.section { border-top: 1px dashed #c3cbd9; }
+.section h2 { color: var(--w14-indigo); font-weight: 800; }
+
+.detail { color: #667085; font-size: .9rem; }
+.detail[data-state="pilih"] { color: var(--w14-blue); font-weight: 600; }
+
+.produk { border-top: 3px solid var(--w14-blue); }
+.produk .kategori { text-transform: capitalize; }
+.produk .card-img-top { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; background: #e6edf7; }
+
+.status { font-size: .9rem; margin-bottom: .5rem; }
+
+.site-footer { background: var(--w14-indigo); color: #aebbd6; }
+.site-footer a { color: #cfd9ee; }
+
+/* Fokus tetap terlihat saat navigasi keyboard */
+:focus-visible { outline: 3px solid var(--w14-blue); outline-offset: 2px; }
+.site-header :focus-visible, .site-footer :focus-visible { outline-color: #fff; }
+
+.legacy-note { border-left: 4px solid var(--w14-stitch); padding-left: .75rem; }

@@ -1,0 +1,103 @@
+:root {
+  --bg: #eef3f8;
+  --card: #ffffff;
+  --ink: #1c2733;
+  --muted: #5f6f81;
+  --line: #cfd9e4;
+  --primary: #1f6f8b;
+  --primary-dark: #17566d;
+  --error-bg: #fdecec;
+  --error: #b3261e;
+  --ok-bg: #e6f5ec;
+  --ok: #1b7a43;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+.kartu {
+  width: 100%;
+  max-width: 480px;
+  background: var(--card);
+  border-radius: 14px;
+  padding: 32px 28px;
+  box-shadow: 0 8px 30px rgba(31, 60, 90, 0.12);
+}
+
+h2 { margin: 0 0 4px; font-size: 1.6rem; }
+.sub { margin: 0 0 24px; color: var(--muted); font-size: 0.95rem; }
+
+label { display: block; margin-bottom: 6px; font-weight: 600; font-size: 0.92rem; }
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 18px;
+  border: 1.5px solid var(--line);
+  border-radius: 8px;
+  font: inherit;
+  color: inherit;
+  background: #fff;
+  transition: border-color .15s, box-shadow .15s;
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(31, 111, 139, 0.2);
+}
+
+textarea { resize: vertical; min-height: 110px; }
+
+.cek { display: flex; align-items: center; gap: 8px; margin-bottom: 22px; }
+.cek label { margin: 0; font-weight: 400; }
+.cek input { width: 18px; height: 18px; accent-color: var(--primary); }
+
+.tombol { display: flex; gap: 10px; }
+
+button {
+  flex: 1;
+  padding: 11px 16px;
+  border: none;
+  border-radius: 8px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background .15s, transform .05s;
+}
+button:active { transform: translateY(1px); }
+button:focus-visible { outline: 3px solid rgba(31, 111, 139, 0.4); outline-offset: 2px; }
+
+.kirim { background: var(--primary); color: #fff; }
+.kirim:hover { background: var(--primary-dark); }
+.clear { background: #e4eaf1; color: var(--ink); }
+.clear:hover { background: #d3dce7; }
+
+/* Pesan error & sukses (pengganti alert) */
+.pesan {
+  margin: 18px 0 0;
+  padding: 0;
+  border-radius: 8px;
+  font-size: 0.93rem;
+}
+.pesan.error,
+.pesan.sukses { padding: 11px 14px; }
+.pesan.error  { background: var(--error-bg); color: var(--error); border-left: 4px solid var(--error); }
+.pesan.sukses { background: var(--ok-bg);    color: var(--ok);    border-left: 4px solid var(--ok); }
+
+input.salah { border-color: var(--error); }

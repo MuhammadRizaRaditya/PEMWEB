@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RIZWEAR — Celana Jeans Online</title>
+  <link rel="stylesheet" href="vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header py-3">
+    <div class="container d-flex flex-wrap align-items-center justify-content-between gap-2">
+      <p class="brand mb-0">RIZWEAR</p>
+      <nav class="d-flex gap-3" aria-label="Navigasi utama">
+        <a href="#katalog">Katalog</a>
+        <a href="#varian">Varian warna</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero py-5">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-6">
+            <h1 class="display-5 fw-bold">Celana jeans, tiga pilihan warna.</h1>
+            <p class="lead text-secondary">Dari biru muda sampai biru tua. Pilih varian yang cocok, lalu lihat detailnya di katalog.</p>
+            <a class="btn btn-primary" href="#katalog">Lihat katalog</a>
+          </div>
+          <div class="col-lg-6">
+            <img class="img-fluid rounded hero-img" src="img/detail-semua-warna.jpg" width="800" height="800"
+                 alt="Tiga celana jeans dalam warna biru muda, biru tua, dan gelap">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section py-5" id="katalog" aria-labelledby="judul-galeri">
+      <div class="container">
+        <h2 id="judul-galeri" class="h3 mb-3">Katalog Produk</h2>
+
+        <p id="status-galeri" class="status alert alert-info" role="status" aria-live="polite">Menunggu data…</p>
+        <p id="detail-produk" class="detail" role="status" aria-live="polite">Klik tombol “Lihat detail” pada kartu produk.</p>
+
+        <!-- Konten dasar tetap terbaca tanpa JavaScript (progressive enhancement) -->
+        <ul id="daftar-statik" class="list-unstyled small">
+          <li>Celana Jeans Bio Blitz (Biru Muda) — Rp199.000</li>
+          <li>Celana Jeans Retro Gelap — Rp199.000</li>
+        </ul>
+
+        <div id="grid-produk" class="row g-4"></div>
+      </div>
+    </section>
+
+    <section class="section py-5" id="varian" aria-labelledby="judul-varian">
+      <div class="container">
+        <h2 id="judul-varian" class="h4">Varian warna</h2>
+        <button type="button" class="btn btn-outline-secondary"
+                data-bs-toggle="collapse" data-bs-target="#info-varian"
+                aria-expanded="false" aria-controls="info-varian">Lihat varian</button>
+        <div class="collapse mt-3" id="info-varian">
+          <div class="card card-body">
+            <p class="mb-2"><span class="badge text-bg-primary">Bio Blitz</span> Biru muda</p>
+            <p class="mb-2"><span class="badge text-bg-dark">Retro Gelap</span> Biru gelap</p>
+            <p class="mb-0"><span class="badge text-bg-primary">Bio Stone</span> Biru tua</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer py-4">
+    <div class="container d-flex flex-wrap justify-content-between gap-2 small">
+      <span>RIZWEAR · Pemrograman Web I (INF2511) · Sub-CPMK10.1.1 · Tahun Akademik 2026</span>
+      <a href="jquery-legacy.html">Perbandingan jQuery legacy</a>
+    </div>
+  </footer>
+
+  <template id="tpl-kartu">
+    <div class="col-md-6 col-xl-4">
+      <article class="card h-100 shadow-sm produk">
+        <img class="card-img-top" src="" alt="" width="800" height="800" loading="lazy">
+        <div class="card-body">
+          <h3 class="h5 card-title"></h3>
+          <p class="card-text small mb-1"></p>
+          <span class="badge text-bg-primary kategori"></span>
+          <button type="button" class="btn btn-sm btn-outline-primary detail mt-3">Lihat detail</button>
+        </div>
+      </article>
+    </div>
+  </template>
+
+  <script type="module" src="js/app.js"></script>
+  <script src="vendor/bootstrap.bundle.min.js"></script>
+</body>
+</html>

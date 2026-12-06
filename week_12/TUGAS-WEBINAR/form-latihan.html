@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Kontak UMKM</title>
+    <link rel="stylesheet" href="style_improved.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Form Kontak UMKM</h2>
+        <p class="sub-text">Pemrograman Web 1 — Pertemuan 12: Validasi Form Lanjutan</p>
+
+        <form id="formKontak" action="#" method="post" novalidate>
+
+            <div class="form-group">
+                <label for="nama">Nama Lengkap:</label>
+                <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap" required>
+                <span class="error" id="errorNama"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="nama@contoh.com" required>
+                <span class="error" id="errorEmail"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="kategori">Kategori Pesan:</label>
+                <select id="kategori" name="kategori" required>
+                    <option value="">-- Pilih Kategori --</option>
+                    <option value="umum">Umum</option>
+                    <option value="produk">Produk</option>
+                    <option value="kerjasama">Kerja Sama</option>
+                </select>
+                <span class="error" id="errorKategori"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="pesan">Pesan:</label>
+                <textarea id="pesan" name="pesan" rows="5" cols="30" required></textarea>
+                <span class="error" id="errorPesan"></span>
+            </div>
+
+            <div class="form-group checkbox-group">
+                <input type="checkbox" id="setuju" name="setuju" required>
+                <label for="setuju">Saya setuju dengan syarat dan ketentuan</label>
+                <span class="error" id="errorSetuju"></span>
+            </div>
+
+            <button type="submit" class="button">Kirim Pesan</button>
+
+            <div id="errorSummary" class="error-summary" role="alert" aria-live="polite" hidden>
+                <ul></ul>
+            </div>
+
+            <div id="pesanSukses" class="success" hidden></div>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,235 @@
+/* Improved styling following the Sistem Operasi design system */
+:root {
+    --navy: #21295C;
+    --teal: #065A82;
+    --amber: #F2A541;
+    --soft: #CADCFC;
+    --body: #1B2430;
+    --light: #F5F7FA;
+    --white: #FFFFFF;
+    --error: #B02A37;
+    --success: #1E7B34;
+    --border: #C9D8E0;
+}
+
+/* Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-family: 'Calibri', 'Arial', sans-serif;
+    line-height: 1.6;
+}
+
+/* Body */
+body {
+    background: var(--light);
+    color: var(--body);
+    padding: 2rem;
+}
+
+/* Container */
+.container {
+    max-width: 650px;
+    margin: 0 auto;
+    background: var(--white);
+    border-radius: 12px;
+    padding: 2.5rem;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    border: 1px solid var(--border);
+}
+
+/* Header */
+h2 {
+    font-family: 'Cambria', 'Georgia', serif;
+    color: var(--navy);
+    text-align: center;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 3px solid var(--soft);
+}
+
+h2 small {
+    display: block;
+    margin-top: 0.5rem;
+    color: var(--teal);
+    font-size: 1.1rem;
+}
+
+/* Form */
+form {
+    margin-top: 1rem;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+label {
+    font-weight: 600;
+    color: var(--body);
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-family: 'Calibri', 'Arial', sans-serif;
+    font-size: 0.95rem;
+    color: var(--body);
+    background: var(--white);
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: var(--teal);
+    box-shadow: 0 0 0 3px var(--soft);
+}
+
+select {
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 12 8' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='%23666' d='M0 0h12L6 8Z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 0.5rem center;
+    padding-right: 2rem;
+}
+
+.textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.error {
+    color: var(--error);
+    font-size: 0.85rem;
+    margin-top: 0.25rem;
+    display: block;
+}
+
+
+.button {
+    width: 100%;
+    padding: 0.9rem 1rem;
+    background: var(--navy);
+    color: var(--white);
+    border: none;
+    border-radius: 6px;
+    font-family: 'Cambria', 'Georgia', serif;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.button:hover {
+    background: var(--teal);
+}
+
+.button:focus {
+    outline: 2px solid var(--amber);
+    outline-offset: 2px;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: var(--body);
+}
+
+.input {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-family: 'Calibri', 'Arial', sans-serif;
+    font-size: 0.95rem;
+    color: var(--body);
+    background: var(--white);
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.input:focus {
+    outline: none;
+    border-color: var(--teal);
+    box-shadow: 0 0 0 3px var(--soft);
+}
+
+.error {
+    color: var(--error);
+    font-size: 0.85rem;
+    margin-top: 0.25rem;
+    display: block;
+}
+
+
+.checkbox-group {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+}
+
+.checkbox-group input {
+    width: auto;
+    margin-top: 0px;
+}
+
+.error-summary {
+    background: #f8d7da;
+    border: 1px solid var(--error);
+    color: var(--error);
+    padding: 0.8rem 1rem;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+    font-size: 0.9rem;
+}
+
+.error-summary ul {
+    margin: 0;
+    padding: 0 0 0 1rem;
+    list-style: none;
+}
+
+ .error-summary li {
+    margin-bottom: 0.25rem;
+}
+
+/* ---- Tambahan perbaikan ---- */
+[hidden] { display: none !important; }
+
+.sub-text { text-align: center; color: var(--teal); margin-bottom: 1rem; }
+
+.success {
+    background: #E8F5E9;
+    border: 1px solid var(--success);
+    color: var(--success);
+    padding: 0.8rem 1rem;
+    border-radius: 6px;
+    margin-top: 1rem;
+}
+
+.invalid { border-color: var(--error) !important; }
+
+.checkbox-group { flex-wrap: wrap; }
+.checkbox-group label { margin: 0; font-weight: normal; }
+.checkbox-group .error { flex-basis: 100%; }
+
+.error-summary ul { list-style: disc; padding-left: 1.2rem; }
+.error-summary a { color: var(--error); text-decoration: underline; }

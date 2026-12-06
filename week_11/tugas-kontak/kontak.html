@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontak Kami</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="kartu">
+    <h2>Hubungi Kami</h2>
+    <p class="sub">Isi formulir di bawah ini dan kami akan membalas secepatnya.</p>
+
+    <form id="formKontak" novalidate>
+      <label for="nama">Nama:</label>
+      <input type="text" id="nama" name="nama" placeholder="Nama lengkap">
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" placeholder="nama@contoh.com">
+
+      <label for="hp">Nomor HP:</label>
+      <input type="tel" id="hp" name="hp" inputmode="numeric" placeholder="081234567890">
+
+      <label for="kategori">Kategori Pesan:</label>
+      <select id="kategori" name="kategori">
+        <option value="umum">Umum</option>
+        <option value="produk">Produk</option>
+        <option value="kerjasama">Kerja Sama</option>
+      </select>
+
+      <label for="pesan">Pesan:</label>
+      <textarea id="pesan" name="pesan" rows="5" cols="30" placeholder="Tulis pesan Anda"></textarea>
+
+      <div class="cek">
+        <input type="checkbox" id="langganan" name="langganan" value="ya">
+        <label for="langganan">Saya ingin menerima newsletter</label>
+      </div>
+
+      <div class="tombol">
+        <button type="submit" class="kirim">Kirim</button>
+        <button type="button" class="clear" id="clearBtn">Clear Data</button>
+      </div>
+
+      <!-- Satu area pesan untuk error maupun sukses (bukan alert) -->
+      <p id="errorMsg" class="pesan" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
